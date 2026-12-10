@@ -82,7 +82,7 @@ impl X11Clipboard {
     }
 
     pub(crate) async fn mime_types(&self) -> Result<Vec<String>, Error> {
-        use x11rb::connection::Connection;
+        use x11rb::protocol::xproto::ConnectionExt;
 
         let selection = self.selection;
         let inner = Arc::clone(&self.inner);
