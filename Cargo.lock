@@ -181,6 +181,7 @@ dependencies = [
  "web-sys",
  "wl-clipboard-rs",
  "x11-clipboard",
+ "x11rb",
 ]
 
 [[package]]
